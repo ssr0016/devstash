@@ -16,12 +16,17 @@
   --primary-foreground: #111114;
   --secondary: #121216;
   --secondary-foreground: #d2d2d6;
+  --surface-raised: #0d0d10;
   --muted: #121216;
   --muted-foreground: #929298;
+  --text-soft: #d2d2d6;
+  --text-faint: #626269;
   --accent: #121216;
   --accent-foreground: #f3f3f5;
   --destructive: #ef4444;
   --border: #25252a;
+  --border-subtle: #19191d;
+  --border-strong: #34343b;
   --input: #34343b;
   --ring: #60a5fa;
   --chart-1: #3b82f6;
@@ -40,11 +45,20 @@
   --sidebar-ring: #60a5fa;
   --brand-blue: #3b82f6;
   --brand-purple: #8b5cf6;
+  --type-snippet: #3b82f6;
   --type-prompt: #a855f7;
   --type-command: #f97316;
   --type-note: #facc15;
+  --type-file: #71717a;
   --type-image: #ec4899;
   --type-link: #10b981;
+  --dashboard-sidebar-width: 22.75rem;
+  --dashboard-topbar-height: 4.75rem;
+  --dashboard-search-width: 31.5rem;
+  --dashboard-content-max: 96rem;
+  --dashboard-card-min: 18rem;
+  --dashboard-card-height: 15.75rem;
+  --dashboard-item-icon-size: 3.25rem;
 }
 
 @theme inline {
@@ -69,6 +83,8 @@
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
   --color-destructive: var(--destructive);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
@@ -76,6 +92,9 @@
   --color-muted: var(--muted);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary: var(--secondary);
+  --color-surface-raised: var(--surface-raised);
+  --color-text-soft: var(--text-soft);
+  --color-text-faint: var(--text-faint);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
   --color-popover-foreground: var(--popover-foreground);
@@ -84,9 +103,11 @@
   --color-card: var(--card);
   --color-brand-blue: var(--brand-blue);
   --color-brand-purple: var(--brand-purple);
+  --color-type-snippet: var(--type-snippet);
   --color-type-prompt: var(--type-prompt);
   --color-type-command: var(--type-command);
   --color-type-note: var(--type-note);
+  --color-type-file: var(--type-file);
   --color-type-image: var(--type-image);
   --color-type-link: var(--type-link);
   --radius-sm: calc(var(--radius) * 0.6);

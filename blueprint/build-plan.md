@@ -3,7 +3,7 @@
 ## MVP
 
 - [x] 1. **Dashboard UI Phase 1** - initialize shadcn/ui and build the dark `/dashboard` shell with DevStash branding, display-only search, New Collection and New Item actions, and sidebar and main placeholders
-- [ ] 2. **Dashboard UI Phase 2** - reproduce `prototypes/dashboard.html` at `/dashboard` with the full sidebar, collection grid, pinned-item list, responsive behavior, and `src/lib/mock-data.ts` as the single display-data source
+- [x] 2. **Dashboard UI Phase 2** - reproduce `prototypes/dashboard.html` at `/dashboard` with the full sidebar, collection grid, pinned-item list, responsive behavior, and `src/lib/mock-data.ts` as the single display-data source
 - [ ] 3. **Dashboard UI Phase 3** - reproduce `prototypes/dashboard-detail.html` with an accessible right-side item-detail drawer showing actions, code, tags, collection, and dates from mock data
 - [ ] 4. **Account access** - register with email and password, sign in with email or GitHub, sign out, and protect the private workspace
 - [ ] 5. **Knowledge workspace** - make the responsive sidebar, mobile drawer, item-type filters, collections, grid/list switching, search entry points, and workspace states functional
