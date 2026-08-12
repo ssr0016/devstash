@@ -10,7 +10,7 @@ Everyday developers, AI-first developers, technical educators, and full-stack bu
 
 ## 3. Features - What does the product need?
 
-The MVP needs authentication, a responsive knowledge workspace, built-in item types, item CRUD, collections, tags, full-text search and filters, favorites, pins, recent items, Markdown and code display, image uploads, and Free-plan limits. The Pro phase adds Stripe billing, general file uploads, custom item types, export, and AI-powered tagging, summaries, code explanations, and prompt optimization. Shared collections, team plans, extensions, an API, and a CLI are future enhancements.
+The MVP starts with three UI-first dashboard phases based on the approved `prototypes/dashboard.html` and `prototypes/dashboard-detail.html`: first the theme and responsive shell, then the complete mock-data dashboard, then the item-detail drawer. After the approved interface is testable, the MVP adds authentication, the functional responsive knowledge workspace, built-in item types, item CRUD, collections, tags, full-text search and filters, favorites, pins, recent items, Markdown and code display, image uploads, and Free-plan limits. The Pro phase adds Stripe billing, general file uploads, custom item types, export, and AI-powered tagging, summaries, code explanations, and prompt optimization. Shared collections, team plans, extensions, an API, and a CLI are future enhancements.
 
 ## 4. Data - What are we storing?
 
@@ -26,7 +26,7 @@ The Free plan allows up to 50 items and 3 collections with basic search and imag
 
 ## 7. UI/UX - How should this look and feel?
 
-Dark-mode-first, minimal, fast, and developer-focused, inspired by Notion, Linear, and Raycast. Use a collapsible desktop sidebar, a mobile drawer, grid and list views, a full-screen item editor, syntax-highlighted code, clear empty/error/loading states, accessible controls, and touch-friendly responsive interactions.
+Dark-mode-first, minimal, fast, and developer-focused, inspired by Notion, Linear, and Raycast. The committed `prototypes/theme.css`, `prototypes/dashboard.html`, and `prototypes/dashboard-detail.html` are the visual source of truth for the dashboard theme, shell, sidebar, top bar, collection cards, pinned items, and right-side item-detail drawer. Use a collapsible desktop sidebar, a mobile drawer, grid and list views, a full-screen item editor, syntax-highlighted code, clear empty/error/loading states, accessible controls, and touch-friendly responsive interactions.
 
 ## 8. Deployment - Where and how will this ship?
 

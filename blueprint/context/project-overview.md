@@ -29,57 +29,65 @@ explicitly grants access.
 
 ### MVP
 
-1. **Account access** - support email-password registration, email or GitHub
+1. **Dashboard UI Phase 1** - initialize shadcn/ui and establish the dark
+   `/dashboard` shell with DevStash branding, display-only search, New Collection
+   and New Item actions, and sidebar and main placeholders.
+2. **Dashboard UI Phase 2** - reproduce `prototypes/dashboard.html` with the full
+   sidebar, collection grid, pinned-item list, responsive layout, and
+   `src/lib/mock-data.ts` as the single display-data source.
+3. **Dashboard UI Phase 3** - reproduce `prototypes/dashboard-detail.html` with
+   an accessible right-side item-detail drawer populated from mock data.
+4. **Account access** - support email-password registration, email or GitHub
    sign-in, sign-out, and protected workspace access.
-2. **Knowledge workspace** - provide responsive sidebar and drawer navigation,
-   item-type and collection navigation, grid/list views, and complete workspace
-   states.
-3. **Text and link items** - provide CRUD for Snippet, Prompt, Note, Command, and
+5. **Knowledge workspace** - make responsive sidebar and drawer navigation,
+   item-type and collection filters, grid/list switching, search entry points,
+   and complete workspace states functional.
+6. **Text and link items** - provide CRUD for Snippet, Prompt, Note, Command, and
    URL items with shared and type-specific fields.
-4. **Markdown and code experience** - edit and preview Markdown, select code
+7. **Markdown and code experience** - edit and preview Markdown, select code
    languages, apply syntax highlighting, and copy snippets or commands.
-5. **Collections** - create, rename, favorite, and delete collections and move
+8. **Collections** - create, rename, favorite, and delete collections and move
    mixed item types between them.
-6. **Tags** - create account-scoped tags, attach or remove them, and prevent
+9. **Tags** - create account-scoped tags, attach or remove them, and prevent
    duplicate names per user.
-7. **Search and filtering** - search owned titles, content, tags, and types while
+10. **Search and filtering** - search owned titles, content, tags, and types while
    combining collection, favorite, and type filters.
-8. **Favorites, pins, and recent items** - mark important items and revisit
+11. **Favorites, pins, and recent items** - mark important items and revisit
    resources ordered by recent use.
-9. **Image items** - upload, preview, rename, and delete supported images while
+12. **Image items** - upload, preview, rename, and delete supported images while
    synchronizing R2 objects with database metadata.
-10. **Free-plan limits** - enforce 50-item and 3-collection limits on the server
+13. **Free-plan limits** - enforce 50-item and 3-collection limits on the server
     and in the UI, with usage and upgrade messaging.
-11. **MVP quality and release** - verify authorization, validation,
+14. **MVP quality and release** - verify authorization, validation,
     accessibility, responsive behavior, tests, migrations, production build,
     and Vercel health checks.
 
 ### Pro
 
-12. **Pro subscriptions** - sell monthly or annual access through Stripe
+15. **Pro subscriptions** - sell monthly or annual access through Stripe
     Checkout and synchronize billing state through verified webhooks.
-13. **Unlimited Pro usage** - lift Free limits for active subscriptions and
+16. **Unlimited Pro usage** - lift Free limits for active subscriptions and
     handle cancellation, expiration, and webhook retries.
-14. **General file items** - allow Pro users to upload, download, rename, and
+17. **General file items** - allow Pro users to upload, download, rename, and
     delete validated documents and templates.
-15. **Custom item types** - allow Pro users to manage personal item types without
+18. **Custom item types** - allow Pro users to manage personal item types without
     modifying protected system types.
-16. **AI tags and summaries** - generate controlled tag and summary suggestions
+19. **AI tags and summaries** - generate controlled tag and summary suggestions
     with gpt-5-nano and require confirmation before saving.
-17. **AI code explanation** - explain snippets and commands with language-aware
+20. **AI code explanation** - explain snippets and commands with language-aware
     context and copy or save actions.
-18. **AI prompt optimization** - propose an improved prompt while preserving the
+21. **AI prompt optimization** - propose an improved prompt while preserving the
     original until the user approves replacement.
-19. **Data export** - export a Pro user's authorized content and metadata as JSON
+22. **Data export** - export a Pro user's authorized content and metadata as JSON
     or ZIP.
 
 ### Future
 
-20. **Shared collections** - grant and revoke viewer or editor access to a
+23. **Shared collections** - grant and revoke viewer or editor access to a
     collection.
-21. **Team workspaces** - add organizations, members, roles, shared ownership,
+24. **Team workspaces** - add organizations, members, roles, shared ownership,
     and team billing.
-22. **Developer integrations** - expose scoped API access and establish capture
+25. **Developer integrations** - expose scoped API access and establish capture
     or import paths for a CLI, VS Code, and browser extensions.
 
 ## Data model
@@ -219,7 +227,7 @@ locked in the feature spec that first introduces each model.
 
 > TODO: The future plan does not specify invitation identity, organization role
 > values, ownership migration rules, API credential format, or integration
-> permission scopes. Define those when features 20-22 are specified.
+> permission scopes. Define those when features 23-25 are specified.
 
 ## Tech stack
 
@@ -252,8 +260,14 @@ sufficient.
 The product is dark-mode-first, minimal, fast, responsive, accessible, and
 touch-friendly, with visual direction inspired by Notion, Linear, and Raycast.
 
+The committed `prototypes/theme.css`, `prototypes/dashboard.html`, and
+`prototypes/dashboard-detail.html` are the visual source of truth for dashboard
+colors, type, spacing, shell geometry, navigation, cards, pinned items, and the
+item-detail drawer. The first three build-plan features port these prototypes
+into the application before authentication or database work.
+
 - **Account screens** - registration and email or GitHub sign-in.
-- **Private workspace** - collapsible desktop sidebar or mobile drawer, type and
+- `/dashboard` - collapsible desktop sidebar or mobile drawer, type and
   collection navigation, search and filters, and grid/list switching.
 - **Item editor** - full-screen create and edit experience with type-specific
   fields, Markdown preview, code highlighting, and copy actions.
@@ -264,8 +278,8 @@ touch-friendly, with visual direction inspired by Notion, Linear, and Raycast.
 - **All screens** - explicit loading, empty, validation, failure, and responsive
   states with accessible controls.
 
-> TODO: The plans specify screens and behavior but not final URL paths. Lock
-> route names in the relevant feature specs rather than inventing them here.
+> TODO: `/dashboard` is locked. Other final URL paths should be defined in their
+> relevant feature specs rather than invented here.
 
 ## Deployment
 
