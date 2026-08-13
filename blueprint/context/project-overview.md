@@ -27,17 +27,20 @@ explicitly grants access.
 
 ## Features
 
+Build progress: 3 of 25 planned features are complete. Account access is the
+next build-plan item.
+
 ### MVP
 
-1. **Dashboard UI Phase 1** - initialize shadcn/ui and establish the dark
+1. **Dashboard UI Phase 1** *(complete)* - initialize shadcn/ui and establish the dark
    `/dashboard` shell with DevStash branding, display-only search, New Collection
    and New Item actions, and sidebar and main placeholders.
-2. **Dashboard UI Phase 2** - reproduce `prototypes/dashboard.html` with the full
+2. **Dashboard UI Phase 2** *(complete)* - reproduce `prototypes/dashboard.html` with the full
    sidebar, collection grid, pinned-item list, responsive layout, and
    `src/lib/mock-data.ts` as the single display-data source.
-3. **Dashboard UI Phase 3** - reproduce `prototypes/dashboard-detail.html` with
-   an accessible right-side item-detail drawer populated from mock data.
-4. **Account access** - support email-password registration, email or GitHub
+3. **Dashboard UI Phase 3** *(complete)* - provide an accessible right-side
+   item-detail drawer populated from mock data.
+4. **Account access** *(next)* - support email-password registration, email or GitHub
    sign-in, sign-out, and protected workspace access.
 5. **Knowledge workspace** - make responsive sidebar and drawer navigation,
    item-type and collection filters, grid/list switching, search entry points,

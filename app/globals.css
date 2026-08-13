@@ -10,6 +10,8 @@
   --foreground: #f3f3f5;
   --card: #09090b;
   --card-foreground: #f3f3f5;
+  --surface-code: #041b2b;
+  --overlay: rgba(0, 0, 0, 0.7);
   --popover: #0d0d10;
   --popover-foreground: #f3f3f5;
   --primary: #f3f3f5;
@@ -52,13 +54,21 @@
   --type-file: #71717a;
   --type-image: #ec4899;
   --type-link: #10b981;
+  --syntax-keyword: #7dd3fc;
+  --syntax-name: #93c5fd;
+  --syntax-string: #a3e635;
+  --syntax-punctuation: #d8b4fe;
+  --syntax-error: #fdba74;
   --dashboard-sidebar-width: 22.75rem;
   --dashboard-topbar-height: 4.75rem;
   --dashboard-search-width: 31.5rem;
+  --dashboard-drawer-width: 45.75rem;
   --dashboard-content-max: 96rem;
   --dashboard-card-min: 18rem;
   --dashboard-card-height: 15.75rem;
   --dashboard-item-icon-size: 3.25rem;
+  --dashboard-code-height: 22rem;
+  --drawer-shadow: -1.5rem 0 4rem rgba(0, 0, 0, 0.35);
 }
 
 @theme inline {
@@ -101,6 +111,8 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
+  --color-surface-code: var(--surface-code);
+  --color-overlay: var(--overlay);
   --color-brand-blue: var(--brand-blue);
   --color-brand-purple: var(--brand-purple);
   --color-type-snippet: var(--type-snippet);
@@ -110,6 +122,12 @@
   --color-type-file: var(--type-file);
   --color-type-image: var(--type-image);
   --color-type-link: var(--type-link);
+  --color-syntax-keyword: var(--syntax-keyword);
+  --color-syntax-name: var(--syntax-name);
+  --color-syntax-string: var(--syntax-string);
+  --color-syntax-punctuation: var(--syntax-punctuation);
+  --color-syntax-error: var(--syntax-error);
+  --shadow-drawer: var(--drawer-shadow);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -131,5 +149,19 @@
   }
   html {
     @apply bg-background font-sans;
+  }
+}
+
+@media (max-width: 82rem) {
+  :root,
+  .dark {
+    --dashboard-drawer-width: 40rem;
+  }
+}
+
+@media (max-width: 46rem) {
+  :root,
+  .dark {
+    --dashboard-code-height: 18rem;
   }
 }
