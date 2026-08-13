@@ -60,6 +60,7 @@
   --syntax-punctuation: #d8b4fe;
   --syntax-error: #fdba74;
   --dashboard-sidebar-width: 22.75rem;
+  --dashboard-mobile-sidebar-width: 22.75rem;
   --dashboard-topbar-height: 4.75rem;
   --dashboard-search-width: 31.5rem;
   --dashboard-drawer-width: 45.75rem;
@@ -69,6 +70,7 @@
   --dashboard-item-icon-size: 3.25rem;
   --dashboard-code-height: 22rem;
   --drawer-shadow: -1.5rem 0 4rem rgba(0, 0, 0, 0.35);
+  --sidebar-drawer-shadow: 1.5rem 0 4rem rgba(0, 0, 0, 0.35);
 }
 
 @theme inline {
@@ -128,6 +130,7 @@
   --color-syntax-punctuation: var(--syntax-punctuation);
   --color-syntax-error: var(--syntax-error);
   --shadow-drawer: var(--drawer-shadow);
+  --shadow-sidebar-drawer: var(--sidebar-drawer-shadow);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -155,6 +158,7 @@
 @media (max-width: 82rem) {
   :root,
   .dark {
+    --dashboard-sidebar-width: 18rem;
     --dashboard-drawer-width: 40rem;
   }
 }

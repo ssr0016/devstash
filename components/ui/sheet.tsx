@@ -49,6 +49,7 @@ function SheetDescription({ className, ...props }: Dialog.Description.Props) {
 
 interface SheetContentProps extends Dialog.Popup.Props {
   overlayClassName?: string;
+  side?: "left" | "right";
   viewportClassName?: string;
 }
 
@@ -56,6 +57,7 @@ function SheetContent({
   children,
   className,
   overlayClassName,
+  side = "right",
   viewportClassName,
   ...props
 }: SheetContentProps) {
@@ -70,7 +72,8 @@ function SheetContent({
       />
       <Dialog.Viewport
         className={cn(
-          "fixed inset-0 z-50 flex justify-end overflow-hidden",
+          "fixed inset-0 z-50 flex overflow-hidden",
+          side === "right" ? "justify-end" : "justify-start",
           viewportClassName,
         )}
         data-slot="sheet-viewport"
@@ -78,7 +81,10 @@ function SheetContent({
         <Dialog.Popup
           aria-modal="true"
           className={cn(
-            "h-dvh w-full max-w-[var(--dashboard-drawer-width)] overflow-y-auto border-l border-border-strong bg-background shadow-drawer transition-transform duration-200 data-ending-style:translate-x-full data-starting-style:translate-x-full max-sm:w-dvw max-sm:max-w-none max-sm:border-l-0 motion-reduce:transition-none",
+            "h-dvh w-full overflow-y-auto bg-background shadow-drawer transition-transform duration-200 motion-reduce:transition-none",
+            side === "right"
+              ? "max-w-[var(--dashboard-drawer-width)] border-l border-border-strong data-ending-style:translate-x-full data-starting-style:translate-x-full max-sm:w-dvw max-sm:max-w-none max-sm:border-l-0"
+              : "max-w-[min(var(--dashboard-mobile-sidebar-width),calc(100dvw-3rem))] border-r border-sidebar-border shadow-sidebar-drawer data-ending-style:-translate-x-full data-starting-style:-translate-x-full",
             className,
           )}
           data-slot="sheet-content"

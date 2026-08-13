@@ -42,9 +42,15 @@ next build-plan item.
    item-detail drawer populated from mock data.
 4. **Account access** *(next)* - support email-password registration, email or GitHub
    sign-in, sign-out, and protected workspace access.
-5. **Knowledge workspace** - make responsive sidebar and drawer navigation,
-   item-type and collection filters, grid/list switching, search entry points,
-   and complete workspace states functional.
+5. **Knowledge workspace** - make the dashboard workspace functional in three
+   reviewable sub-features:
+   - **5a. Responsive sidebar navigation** *(complete)* - add linked item types,
+     favorite and recent collections, an accessible sidebar toggle, collapsible
+     desktop navigation, and a modal mobile navigation drawer.
+   - **5b. Workspace navigation and filters** - make item-type and collection
+     navigation filter the displayed mock workspace data.
+   - **5c. Workspace controls and states** - add functional search entry points,
+     grid/list switching, and complete mock workspace states.
 6. **Text and link items** - provide CRUD for Snippet, Prompt, Note, Command, and
    URL items with shared and type-specific fields.
 7. **Markdown and code experience** - edit and preview Markdown, select code
@@ -263,11 +269,11 @@ sufficient.
 The product is dark-mode-first, minimal, fast, responsive, accessible, and
 touch-friendly, with visual direction inspired by Notion, Linear, and Raycast.
 
-The committed `prototypes/theme.css`, `prototypes/dashboard.html`, and
-`prototypes/dashboard-detail.html` are the visual source of truth for dashboard
-colors, type, spacing, shell geometry, navigation, cards, pinned items, and the
-item-detail drawer. The first three build-plan features port these prototypes
-into the application before authentication or database work.
+The first three build-plan features ported the approved dashboard prototypes
+into the application. The current `/dashboard` implementation and committed
+screenshots under `blueprint/reference/` now preserve the dashboard colors,
+type, spacing, shell geometry, navigation, cards, pinned items, and item-detail
+drawer after the throwaway prototype files were consumed.
 
 - **Account screens** - registration and email or GitHub sign-in.
 - `/dashboard` - collapsible desktop sidebar or mobile drawer, type and

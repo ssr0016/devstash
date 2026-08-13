@@ -6,7 +6,10 @@
 - [x] 2. **Dashboard UI Phase 2** - reproduce `prototypes/dashboard.html` at `/dashboard` with the full sidebar, collection grid, pinned-item list, responsive behavior, and `src/lib/mock-data.ts` as the single display-data source
 - [x] 3. **Dashboard UI Phase 3** - reproduce `prototypes/dashboard-detail.html` with an accessible right-side item-detail drawer showing actions, code, tags, collection, and dates from mock data
 - [ ] 4. **Account access** - register with email and password, sign in with email or GitHub, sign out, and protect the private workspace
-- [ ] 5. **Knowledge workspace** - make the responsive sidebar, mobile drawer, item-type filters, collections, grid/list switching, search entry points, and workspace states functional
+- [ ] 5. **Knowledge workspace**
+  - [x] 5a. **Responsive sidebar navigation** - add linked item types, favorite and recent collections, an accessible sidebar toggle, collapsible desktop navigation, and a modal mobile navigation drawer
+  - [ ] 5b. **Workspace navigation and filters** - make item-type and collection navigation filter the displayed mock workspace data
+  - [ ] 5c. **Workspace controls and states** - add functional search entry points, grid/list switching, and complete mock workspace states
 - [ ] 6. **Text and link items** - create, view, edit, and delete Snippet, Prompt, Note, Command, and URL items with titles, descriptions, and type-specific content
 - [ ] 7. **Markdown and code experience** - edit Markdown, preview formatted content, choose a programming language, and display snippets and commands with syntax highlighting and copy actions
 - [ ] 8. **Collections** - create, rename, favorite, and delete collections, then add or move mixed item types between them
